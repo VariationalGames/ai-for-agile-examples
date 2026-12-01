@@ -108,8 +108,8 @@
 - Any counting dispute can be resolved by returning to the game and filling in more stones.
   Eventually, the players will reach a fully provable result.
 - A player cannot lose unless they have played a move — it's a forfeit instead.
-- There is no immediate ko in Badux. There are only impractical super-kos.
-- There are no ladders in Badux.
+- There is no immediate ko in Lotus Go. There are only impractical super-kos.
+- There are no ladders in Lotus Go.
 - Radius-3 boards are too small to be representative: a game on a board that small does not behave
   like a real game, so draw no conclusions from r3 games. Do not run games on boards smaller than r5
   anywhere — r5 is the smallest real board.
