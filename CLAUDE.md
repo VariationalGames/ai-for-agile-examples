@@ -15,6 +15,9 @@ Lotus Go has the same rules as Go, but is played on a hex board.
 
 `doc/ubiquitous-language.md` defines the project's terms. Use them.
 
+`doc/domain-model.md` has the domain's rules and how its parts relate. Read it before changing how
+games, players or results behave.
+
 ### Architecture
 
 The full picture is in the `project-context` skill. This is the frame every session needs:

@@ -24,7 +24,7 @@ yours. Read these, see what they do and why, and then write your own.
 The layout mirrors the project the files come from, so what you see on screen in a talk is what you
 find here.
 
-- `CLAUDE.md`: the project-wide standing prompt, loaded on every command.
+- `CLAUDE.md`: the project-wide standing prompt, always loaded.
 - `personal-CLAUDE.md`: one person's own standing prompt. In real life it lives at `~/.claude/CLAUDE.md`,
   outside any repository; it is here so you can see the two side by side.
 - `.claude/skills/`: the skills, one directory each. A skill is a written process for one kind of work,
