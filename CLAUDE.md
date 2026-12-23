@@ -13,14 +13,18 @@ Lotus Go has the same rules as Go, but is played on a hex board.
 - **How games start**: invites, challenges and rematches, or a tournament.
 - **Around the games**: reviews, ratings and leaderboards, moderation.
 
-`doc/ubiquitous-language.md` defines the project's terms. Use them.
+`doc/project/ubiquitous-language.md` defines the project's terms. Use them.
 
-`doc/domain-model.md` has the domain's rules and how its parts relate. Read it before specifying or
+`doc/project/domain-model.md` has the domain's rules and how its parts relate. Read it before specifying or
 changing how games, players or results behave.
+
+Package `variationalgo.domain` (`src/main/scala/variationalgo/domain/`) has the exact shape of each thing
+in the domain. Read the entities you are about to specify or change.
 
 ### Architecture
 
-The full picture is in the `project-context` skill. This is the frame every session needs:
+The full picture is in `doc/project/codebase-guide.md`. Read it before working in a part of the code you
+have not seen in this session. This is the frame every session needs:
 
 - **Backend**: Scala 3 and ZIO. Four layers wired in `Layers.scala`: repos, integration services,
   business services, APIs, each a trait/impl pair. The `bot-arena` and `player-agent` sub-projects
@@ -31,6 +35,13 @@ The full picture is in the `project-context` skill. This is the frame every sess
   Schema changes are numbered migrations in `src/main/resources/sql/create_schema/`.
 - **Frontend**: React, TypeScript and Vite in `web/`. MVC, with board controllers over a canvas.
 - **One process**: `EventHub` is an in-process bus, which is why the deployment is one replica.
+
+Three deeper documents sit beside the guide. Read the one that fits before working in its area:
+
+- `game-intelligence.md`: board intelligence, score estimation and the bots.
+- `bot-decisions.md`: exactly when each bot resigns, passes or accepts a count. Read it before answering
+  any question about that.
+- `frontend-architecture.md`: how the front end is built, and its known hazards.
 
 ## How we work
 
@@ -63,6 +74,8 @@ The full picture is in the `project-context` skill. This is the frame every sess
   documents such as epic scopes and plans. "Open" doesn't mean undecided: a signed scope there is
   binding.
 - When a spec is completed, it moves to `doc/closed/` with a date-stamp filename prefix.
+- `doc/project/` is outside the spec cycle. It holds the standing documents about the project: the
+  domain, the codebase, and how to set up and run it.
 - When implementing a spec, stay on spec. If anything is unclear or seems wrong, ask before
   improvising.
 - **The survey skips the spec cycle.** There, the AI has full architectural authority: we settle the
@@ -78,7 +91,7 @@ The full picture is in the `project-context` skill. This is the frame every sess
 
 - The Scala test suite has two independent parts: `sbt test` (unit) and `sbt sequentialSuite`
   (sequential/repo). Both are required to pass.
-- When writing tests, follow "Testing Patterns" in the `project-context` skill.
+- When writing tests, follow "Testing Patterns" in `doc/project/codebase-guide.md`.
 
 ### Style
 
