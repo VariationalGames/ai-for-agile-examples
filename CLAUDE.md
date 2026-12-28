@@ -76,6 +76,8 @@ Three deeper documents sit beside the guide. Read the one that fits before worki
 - When a spec is completed, it moves to `doc/closed/` with a date-stamp filename prefix.
 - `doc/project/` is outside the spec cycle. It holds the standing documents about the project: the
   domain, the codebase, and how to set up and run it.
+- `doc/project/specs/` describes the four documents of the spec cycle: what each one is, how it is
+  written and how it is approved. `roles.md` there says who is contributor, owner and steward on each.
 - When implementing a spec, stay on spec. If anything is unclear or seems wrong, ask before
   improvising.
 - **The survey skips the spec cycle.** There, the AI has full architectural authority: we settle the
