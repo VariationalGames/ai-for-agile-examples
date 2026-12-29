@@ -23,7 +23,7 @@ in the domain. Read the entities you are about to specify or change.
 
 ### Architecture
 
-The full picture is in `doc/project/codebase-guide.md`. Read it before working in a part of the code you
+The full picture is in `doc/project/system-design/codebase-guide.md`. Read it before working in a part of the code you
 have not seen in this session. This is the frame every session needs:
 
 - **Backend**: Scala 3 and ZIO. Four layers wired in `Layers.scala`: repos, integration services,
@@ -93,7 +93,7 @@ Three deeper documents sit beside the guide. Read the one that fits before worki
 
 - The Scala test suite has two independent parts: `sbt test` (unit) and `sbt sequentialSuite`
   (sequential/repo). Both are required to pass.
-- When writing tests, follow "Testing Patterns" in `doc/project/codebase-guide.md`.
+- When writing tests, follow "Testing Patterns" in `doc/project/system-design/codebase-guide.md`.
 
 ### Style
 
